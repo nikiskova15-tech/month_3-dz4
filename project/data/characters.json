@@ -1,0 +1,17 @@
+[
+  {
+    "name":"Dipper Pains",
+    "age" : "12 y.o",
+    "photo" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCQjEMitK59q0Hgs8hhNqbCO42SMvQfyy-g5yRyPoEs5JkLU3rYDqKcqNl&s=10"
+  },
+  {
+    "name":"Violet Evergarden",
+    "age" : "16 y.o",
+    "photo" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSamSKRhWV8MD0bXvbGDLyjGOAafJ8rBw3C3dYYpTeIoeEu1wfDZkBH8ig&s=10"
+  },
+  {
+    "name":"Tony Stark",
+    "age" : "38 y.o",
+    "photo" : "https://mediaproxy.tvtropes.org/width/1200/https://static.tvtropes.org/pmwiki/pub/images/tony_stark.png"
+  }
+]

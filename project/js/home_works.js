@@ -167,14 +167,14 @@ xhr.onload = () => {
 // JSON ANY
 
 const xhr2 = new XMLHttpRequest();
-xhr2.open('GET', '../data/quotes.json');
+xhr2.open('GET', '../data/any.json');
 xhr2.setRequestHeader('content-type', 'application/json');
 xhr2.send();
 xhr2.onload = () => {
     const text = JSON.parse(xhr2.response)
     console.log(text)
-    text.forEach((t) => {
-        console.log(`Великий человек ${t.name} говорил " ${t.quote} "`)
+    text.forEach((i) => {
+        console.log(`Великий человек ${i.name} говорил " ${i.quote} "`)
     })
     console.log("auf🐺👆👆")
 }
